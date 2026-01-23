@@ -65,7 +65,8 @@
 
 .pink-leaf {
   position: absolute;
-
+top: 23%;
+right: 27%;
   width: 130px;
   transform-origin: center;
   animation: leafPulse 3s ease-in-out infinite;

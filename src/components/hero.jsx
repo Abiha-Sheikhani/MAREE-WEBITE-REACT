@@ -1,6 +1,5 @@
 import { Typography } from "antd";
 import { useEffect, useRef } from "react";
-import "../index.css";
 
 import cycle from "../assets/cycle.png";
 import pink from "../assets/pink.png";
