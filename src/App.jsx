@@ -1,5 +1,9 @@
 
 import './App.css'
+import CustomCursor from './components/cursor'
+import PortfolioItem from './components/end'
+
+import Gallery from './components/gallery'
 import Hero from './components/hero'
 
 function App() {
@@ -7,8 +11,11 @@ function App() {
 
   return (
     <>
-      <Hero
-      />
+      <Hero/>
+      <Gallery/>
+      <CustomCursor />
+      <PortfolioItem/>
+     
     </>
   )
 }
